@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+*body{
+    font-family: 'Poppins', sans-serif;
+    background-color: #a57878;
+}
+*header {
+    display: flex;
+    justify-content: space-between
+    align-items: center
+    padding: 20px;
+    background-color:#fff;
+}
+
+*header h1 {
+        color: #333;
+}
+*nav {
+    text-decoration: none;
+    margin: 0 10px;
+    color: #333;
+}
+
+*button {
+    padding: 10px 20px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+*hero{
+      hero height
+}
+
+
