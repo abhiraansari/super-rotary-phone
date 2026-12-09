@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Mishii</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="floating-decor" aria-hidden="true">
+    <span>♡</span><span>✿</span><span>♡</span><span>✦</span><span>🦋</span>
+    <span>♡</span><span>✿</span><span>✧</span><span>♡</span><span>🦋</span>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#home">For Mishii <span>♡</span></a>
+    <button class="music-btn" id="musicBtn" type="button">♫ Play music</button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <p class="eyebrow">A little surprise made just for you</p>
+      <div class="big-heart" aria-hidden="true">♡</div>
+      <h1>Happy Birthday<br><span>Mishii!</span></h1>
+      <p class="hero-text">Today is all about celebrating the wonderful person you are.</p>
+      <a class="main-btn" href="#wishes">Open your surprise <span>↓</span></a>
+      <div class="hero-note">Made with lots of love and little bits of magic ✨</div>
+    </section>
+
+    <section class="section letter-section" id="wishes">
+      <p class="eyebrow">01 · A message for you</p>
+      <h2>Wishes For You <span>♡</span></h2>
+      <article class="letter-card">
+        <div class="card-flower">✿</div>
+        <p class="script">Dear Mishii,</p>
+        <p>May your birthday bring you endless reasons to smile, beautiful moments to remember, and dreams that slowly turn into reality.</p>
+        <p>May every new day bring you peace, happiness, kind people, and lovely surprises. Keep shining just the way you do!</p>
+        <p class="script signoff">With lots of love ♡</p>
+      </article>
+    </section>
+
+    <section class="section wishes-section" id="little-wishes">
+      <p class="eyebrow">02 · Tap to open</p>
+      <h2>Six Little Wishes</h2>
+      <p class="section-intro">Choose a balloon and discover a little birthday wish.</p>
+      <div class="balloon-grid">
+        <button class="balloon balloon-pink" data-wish="May your days be filled with happiness.">1</button>
+        <button class="balloon balloon-lilac" data-wish="May your dreams find their way to you.">2</button>
+        <button class="balloon balloon-peach" data-wish="May you always feel loved and appreciated.">3</button>
+        <button class="balloon balloon-blue" data-wish="May you find magic in little things.">4</button>
+        <button class="balloon balloon-yellow" data-wish="May laughter follow you everywhere.">5</button>
+        <button class="balloon balloon-rose" data-wish="May this year be your sweetest chapter yet.">6</button>
+      </div>
+      <div class="wish-message" id="wishMessage" aria-live="polite">Your little wish will appear here ✨</div>
+    </section>
+
+    <section class="section memory-section" id="memories">
+      <p class="eyebrow">03 · Little moments</p>
+      <h2>Our Memories <span>♡</span></h2>
+      <p class="section-intro">No pictures needed — just a few sweet words to keep.</p>
+      <div class="memory-grid">
+        <div class="memory-card"><span>🌷</span><h3>Beautiful moments</h3><p>The little moments that make life special.</p></div>
+        <div class="memory-card"><span>🧸</span><h3>Sweet memories</h3><p>All the laughs and smiles worth remembering.</p></div>
+        <div class="memory-card"><span>✨</span><h3>Bright days</h3><p>May many more lovely memories find you.</p></div>
+      </div>
+    </section>
+
+    <section class="section constellation-section" id="constellation">
+      <p class="eyebrow">04 · Written in the stars</p>
+      <h2>A Little Constellation</h2>
+      <p class="section-intro">A sky full of tiny stars, just for your special day.</p>
+      <div class="star-heart" aria-label="Heart made of stars">
+        <span>✦</span><span>·</span><span>✧</span><span>·</span><span>✦</span>
+        <span>·</span><span>✧</span><span>·</span><span>✦</span><span>·</span>
+        <span>✧</span><span>·</span><span>✦</span><span>·</span><span>✧</span>
+        <span>·</span><span>✦</span><span>·</span><span>✧</span><span>·</span>
+        <span>✦</span><span>·</span><span>✧</span><span>·</span><span>✦</span>
+      </div>
+      <p class="star-caption">Keep being your own kind of sparkle, Mishii ✨</p>
+    </section>
+
+    <section class="section final-section" id="final">
+      <p class="eyebrow">05 · The final surprise</p>
+      <div class="cake" aria-hidden="true">🎂</div>
+      <h2>Make a wish, Mishii!</h2>
+      <p>May this new chapter be full of love, laughter, success, and unforgettable happiness.</p>
+      <button class="main-btn" id="celebrateBtn" type="button">Celebrate! 🎉</button>
+      <div class="final-message" id="finalMessage" aria-live="polite">You deserve all the happiness in the world. Happy Birthday! ♡</div>
+      <div class="signature">With love, always ♡</div>
+    </section>
+  </main>
+
+  <footer>Made especially for Mishii <span>♡</span></footer>
+  <audio id="birthdayAudio" loop>
+    <!-- Add your own royalty-free MP3 file and name it birthday-song.mp3 -->
+    <source src="birthday-song.mp3" type="audio/mpeg">
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>

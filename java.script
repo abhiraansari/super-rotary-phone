@@ -1,0 +1,54 @@
+const wishMessage = document.getElementById("wishMessage");
+const wishButtons = document.querySelectorAll(".balloon");
+
+wishButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    wishMessage.textContent = button.dataset.wish;
+  });
+});
+
+const celebrateBtn = document.getElementById("celebrateBtn");
+const finalMessage = document.getElementById("finalMessage");
+
+function makeConfetti() {
+  const colors = ["#e77b9e", "#f3c66b", "#b6a2d9", "#8dbbd6"];
+
+  for (let i = 0; i < 100; i++) {
+    const piece = document.createElement("span");
+
+    piece.className = "confetti";
+    piece.style.left = Math.random() * 100 + "vw";
+    piece.style.backgroundColor =
+      colors[Math.floor(Math.random() * colors.length)];
+
+    piece.style.animationDuration = "3s";
+
+    document.body.appendChild(piece);
+
+    setTimeout(() => piece.remove(), 4000);
+  }
+}
+
+celebrateBtn.addEventListener("click", () => {
+  finalMessage.textContent =
+    "Happy Birthday Mishii! May all your wishes come true! ❤️";
+
+  makeConfetti();
+});
+
+const musicBtn = document.getElementById("musicBtn");
+const birthdayAudio = document.getElementById("birthdayAudio");
+
+musicBtn.addEventListener("click", async () => {
+  if (birthdayAudio.paused) {
+    try {
+      await birthdayAudio.play();
+      musicBtn.textContent = "♫ Pause music";
+    } catch (error) {
+      musicBtn.textContent = "Add birthday-song.mp3";
+    }
+  } else {
+    birthdayAudio.pause();
+    musicBtn.textContent = "♫ Play music";
+  }
+});
